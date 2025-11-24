@@ -1,0 +1,17 @@
+# Laravel
+next-backend/vendor/
+next-backend/storage/*.key
+next-backend/.env
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
